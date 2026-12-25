@@ -1,0 +1,8 @@
+build/
+devel/
+install/
+log/
+.DS_Store
+.vscode/
+export.log
+*.csv

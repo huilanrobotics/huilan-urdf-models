@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="dt_01_pro_urdf">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.069597 0.0020944 0.16828"
+        rpy="0 0 0" />
+      <mass
+        value="6.1212" />
+      <inertia
+        ixx="0.050518"
+        ixy="3.632E-05"
+        ixz="-0.0045847"
+        iyy="0.13181"
+        iyz="3.1425E-06"
+        izz="0.17321" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="laser_Link">
+    <inertial>
+      <origin
+        xyz="0.00064089 -2.1234E-06 -0.045256"
+        rpy="0 0 0" />
+      <mass
+        value="0.011719" />
+      <inertia
+        ixx="1.4931E-05"
+        ixy="5.0709E-11"
+        ixz="1.1957E-07"
+        iyy="5.3595E-06"
+        iyz="-2.8264E-10"
+        izz="1.7083E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/laser_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/laser_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="laser_joint"
+    type="fixed">
+    <origin
+      xyz="0.318 0 0.1913"
+      rpy="3.1416 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="laser_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="wheel_l_Link">
+    <inertial>
+      <origin
+        xyz="-1.6956E-09 -0.002636 -1.7357E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.58552" />
+      <inertia
+        ixx="0.0013566"
+        ixy="1.9041E-11"
+        ixz="-4.0574E-11"
+        iyy="0.0025143"
+        iyz="-1.4983E-07"
+        izz="0.0013567" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/wheel_l_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/wheel_l_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_l_joint"
+    type="continuous">
+    <origin
+      xyz="0 0.1818 0.0845"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_l_Link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="wheel_r_Link">
+    <inertial>
+      <origin
+        xyz="-2.4967E-09 0.002636 -1.7358E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.58552" />
+      <inertia
+        ixx="0.0013566"
+        ixy="-2.2201E-11"
+        ixz="-3.7945E-11"
+        iyy="0.0025143"
+        iyz="1.4984E-07"
+        izz="0.0013567" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/wheel_r_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_pro_urdf/meshes/wheel_r_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_r_joint"
+    type="continuous">
+    <origin
+      xyz="0 -0.1818 0.0845"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_r_Link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+</robot>

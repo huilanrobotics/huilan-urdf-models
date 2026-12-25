@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'fl_rot_joint', 'fl_wheel_joint', 'fr_rot_joint', 'fr_wheel_joint', 'bl_rot_joint', 'bl_wheel_joint', 'br_rot_joint', 'br_wheel_joint', ]

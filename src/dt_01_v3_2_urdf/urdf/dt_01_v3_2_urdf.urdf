@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-1-g15f4949  Build Version: 1.6.7594.29634
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="dt_01_v3_2_urdf">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00113891018531733 0.00043237920634264 0.0559342820694116"
+        rpy="0 0 0" />
+      <mass
+        value="7.14628522147361" />
+      <inertia
+        ixx="0.0914858143086032"
+        ixy="2.4715993596461E-05"
+        ixz="-0.00836068211666343"
+        iyy="0.0901189810870146"
+        iyz="1.95715088924456E-06"
+        izz="0.172509516025855" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="laser_link">
+    <inertial>
+      <origin
+        xyz="-0.417698023781945 -0.00267697443319339 -0.107855828167342"
+        rpy="0 0 0" />
+      <mass
+        value="51.3406110412951" />
+      <inertia
+        ixx="0.536546317543279"
+        ixy="0.0259870876706058"
+        ixz="0.107318811095407"
+        iyy="3.72177858024263"
+        iyz="-0.00411928403510231"
+        izz="3.77497987497892" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/laser_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/laser_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="laser_joint"
+    type="fixed">
+    <origin
+      xyz="0.196 0 0.1795"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="laser_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="imu_link">
+    <inertial>
+      <origin
+        xyz="-0.000225545819300757 8.00491583122043E-09 0.0100091058661431"
+        rpy="0 0 0" />
+      <mass
+        value="0.0173075748852851" />
+      <inertia
+        ixx="4.34479304722677E-06"
+        ixy="2.24413763163706E-12"
+        ixz="7.52038357286588E-09"
+        iyy="4.46684658003878E-06"
+        iyz="-7.71337547157748E-13"
+        izz="6.89060319696891E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/imu_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/imu_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="imu_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.023"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="imu_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="left_wheel_link">
+    <inertial>
+      <origin
+        xyz="1.55711327546405E-08 0.0457516582752537 -2.42031608601451E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.446600431970862" />
+      <inertia
+        ixx="0.000779751700734977"
+        ixy="-5.01441471484798E-09"
+        ixz="3.68147520532268E-08"
+        iyy="0.00144637379160594"
+        iyz="-1.45193426759481E-08"
+        izz="0.000779703020994288" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/left_wheel_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/left_wheel_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0 0.11 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_wheel_link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="right_wheel_link">
+    <inertial>
+      <origin
+        xyz="2.09669628589622E-08 -0.0457516674393752 -2.41448225372226E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.446600534226586" />
+      <inertia
+        ixx="0.000779754565877871"
+        ixy="5.19962714453437E-09"
+        ixz="3.79684958442955E-08"
+        iyy="0.00144637394244253"
+        iyz="1.46071294080842E-08"
+        izz="0.000779700312344962" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/right_wheel_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://dt_01_v3_2_urdf/meshes/right_wheel_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0 -0.11 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_wheel_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+</robot>
