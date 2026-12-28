@@ -60,3 +60,14 @@ roslaunch dt_01_pro_urdf gazebo.launch
 ## License
 
 Released under the **MIT License**. See [LICENSE](./LICENSE).
+
+---
+
+## Companion HUILAN Repositories & Engineering Guides
+
+- **10 Chassis, BMS & Lift ROS / ROS 2 Drivers:** [huilan-chassis-ros2](https://github.com/huilanrobotics/huilan-chassis-ros2)
+- **ZKF-150 6-DOF Mobile Manipulator URDF & Python SDK:** [huilan-mobile-manipulator-ros2](https://github.com/huilanrobotics/huilan-mobile-manipulator-ros2)
+- **AMR Fleet API Guide (Modbus TCP / MQTT / HTTP REST v2):** [huilanrobotics.com/resources/fleet-api-guide/](https://huilanrobotics.com/resources/fleet-api-guide/)
+- **ROS 2 SDK, 48V-12V Power Box Pinouts & Verified Sensor Matrix:** [huilanrobotics.com/resources/ros2-sdk/](https://huilanrobotics.com/resources/ros2-sdk/)
+- **ROS 2 Humble & Nav2 CAN Bus Integration Guide:** [Read Tutorial](https://huilanrobotics.com/blog/ros2-humble-nav2-can-bus-robot-chassis-integration/)
+- **How to Read a Mobile Robot Technical Datasheet:** [Read 10-Spec Guide](https://huilanrobotics.com/blog/how-to-read-mobile-robot-technical-datasheet/)
